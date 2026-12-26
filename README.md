@@ -6,7 +6,7 @@ I work in NHS mental health and hold an MSc in International Business with Data 
 
 ## Selected work
 
-- **Retail analytics:** Analysed 99,457 transaction records in Excel and Power BI. Built interactive dashboards to compare sales and transaction patterns by location, category and payment method.
+- **[Istanbul Retail Sales | Power BI](https://github.com/markemy2/markemy2/blob/main/projects/istanbul-retail-sales/README.md):** Built an interactive Power BI dashboard for an academic portfolio project, analysing 99,457 transaction records across 10 malls.
 - **Digital payments research:** Surveyed 315 respondents about OPay in Nigeria and used SPSS to analyse what was associated with intended future use. Ease of use had the strongest association in the model; perceived security mattered too.
 - **User research at DecDen:** Ran usability tests, interviews and surveys, then turned the findings into recommendations for design and product teams.
 
